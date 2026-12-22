@@ -26,13 +26,19 @@ Where:
 	5) Calculate magnitude spectrum using abs()
 	6) Plot the DFT using stem()
 	7)Stop the program
+<img width="724" height="1600" alt="WhatsApp Image 2026-12-19 at 09 59 07 (2)" src="https://github.com/user-attachments/assets/178d9267-bd04-4c68-ae3b-c82108d59fb7" />
 
 # MATLAB CODE :
 
+<img width="724" height="1600" alt="WhatsApp Image 2026-12-19 at 09 59 05 (1)" src="https://github.com/user-attachments/assets/3e9916ed-c931-4ee4-b295-b13fab193b14" />
+
 # OUTPUT GRAPH :
+<img width="1600" height="724" alt="WhatsApp Image 2026-12-19 at 09 59 05 (2)" src="https://github.com/user-attachments/assets/5ac3fe34-8731-466b-9551-ed2cbb1c56d5" />
 
 # Result :
 Thus, the Discrete Fourier Transform of the given discrete-time signal was successfully computed and plotted using MATLAB.
+<img width="724" height="1600" alt="WhatsApp Image 2026-12-19 at 09 59 06" src="https://github.com/user-attachments/assets/79a03a9b-1588-49b5-b5d6-ed230b300779" />
+
 
 
 
