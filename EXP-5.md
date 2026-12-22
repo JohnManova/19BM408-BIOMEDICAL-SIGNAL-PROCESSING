@@ -68,7 +68,8 @@ The steps involved are:
 <img width="1440" height="2560" alt="WhatsApp Image 2026-12-22 at 14 03 54 (1)" src="https://github.com/user-attachments/assets/d74b6c1c-988b-4255-9183-2f3a88bdc98f" />
 
 # OUTPUT GRAPH :
-<img width="2560" height="1440" alt="WhatsApp Image 2026-12-22 at 14 03 53 (1)" src="https://github.com/user-attachments/assets/5fefe20d-f8e5-4121-9145-1c75ecf8bfad" />
+<img width="2560" height="1440" alt="WhatsApp Image 2026-12-22 at 14 03 51" src="https://github.com/user-attachments/assets/0616ee4f-b8e2-4e82-8cf1-da0ab8f8620d" />
+
 
 # RESULT:
 A digital Butterworth low pass filter satisfying the given constraints was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
