@@ -36,10 +36,15 @@ h(n)=h_d (n)⋅w(n)
 4.	Generate rectangular window
 5.	Multiply both
 6.	Plot frequency response
+  <img width="1440" height="2560" alt="WhatsApp Image 2026-12-22 at 14 03 57" src="https://github.com/user-attachments/assets/15ccfde0-bc2a-49e4-89ff-0c099a1ea82b" />
+
 
 # MATLAB CODE :
+<img width="1440" height="2560" alt="WhatsApp Image 2026-12-22 at 14 03 58" src="https://github.com/user-attachments/assets/4eb24b57-25ac-49dc-9dc6-b3ac239dd87a" />
 
 # OUTPUT GRAPH :
+<img width="1440" height="2560" alt="WhatsApp Image 2026-12-22 at 14 03 56 (1)" src="https://github.com/user-attachments/assets/baa87670-486d-4adb-8c14-5fb49255c6f8" />
 
 # RESULT :
 The FIR filter was designed using Rectangular window.
+<img width="1440" height="2560" alt="WhatsApp Image 2026-12-22 at 14 03 58" src="https://github.com/user-attachments/assets/4eb24b57-25ac-49dc-9dc6-b3ac239dd87a" />
