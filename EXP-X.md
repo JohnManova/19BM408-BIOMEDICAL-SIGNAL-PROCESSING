@@ -29,12 +29,16 @@ brain injuries. MATLAB provides efficient tools for signal visualization and pro
 4.	Plot the EEG signal in the time domain.
 5.	Analyze the waveform characteristics.
 6.	Display the result
+<img width="1440" height="2560" alt="WhatsApp Image 2026-12-22 at 14 04 01 (1)" src="https://github.com/user-attachments/assets/ad90bc40-3786-48f7-a97d-7bf6851913bc" />
 
 # MAT LAB CODE :
+<img width="1440" height="2560" alt="WhatsApp Image 2026-12-22 at 14 04 02" src="https://github.com/user-attachments/assets/338430a8-b7da-4626-8bfc-d694b8e64bd0" />
 
 # OUTPUT GRAPH :
+<img width="1440" height="2560" alt="WhatsApp Image 2026-12-22 at 14 04 01 (2)" src="https://github.com/user-attachments/assets/9f2f584f-7aae-4a77-b9ed-7492e1034218" />
 
 # RESULT :
 The EEG signal was successfully analyzed and its waveform was visualized using MATLAB
+<img width="1440" height="2560" alt="WhatsApp Image 2026-12-22 at 14 04 02 (1)" src="https://github.com/user-attachments/assets/8f468318-e2cc-4bf1-9994-b357aba10b7d" />
 
 
